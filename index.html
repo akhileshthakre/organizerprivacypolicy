@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Privacy Policy - Organizer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Privacy Policy for Organizer browser extension."
+  />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-elevated: #020617;
+      --card: #020617;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.06);
+      --border: #1e293b;
+      --text-main: #e5e7eb;
+      --text-muted: #94a3b8;
+      --text-heading: #f9fafb;
+      --radius-lg: 16px;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.75);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0, #020617 50%, #020617 100%);
+      color: var(--text-main);
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 880px;
+      background: radial-gradient(circle at top left, #0b1120 0, #020617 55%);
+      border-radius: 24px;
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      box-shadow: var(--shadow-soft);
+      padding: 28px 22px 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    @media (min-width: 768px) {
+      .page {
+        padding: 36px 40px 40px;
+      }
+    }
+
+    .glow {
+      position: absolute;
+      inset: -40%;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(56, 189, 248, 0.12), transparent 55%),
+        radial-gradient(circle at 100% 0%, rgba(129, 140, 248, 0.08), transparent 55%);
+      opacity: 0.9;
+      pointer-events: none;
+      mix-blend-mode: screen;
+    }
+
+    .page-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      color: var(--text-muted);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      width: fit-content;
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: radial-gradient(circle, var(--accent) 0, #22c55e 45%, transparent 80%);
+      box-shadow: 0 0 12px rgba(34, 197, 94, 0.9);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      color: var(--text-heading);
+      letter-spacing: 0.01em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      max-width: 620px;
+    }
+
+    .meta {
+      margin-top: 4px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .meta strong {
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    main {
+      display: grid;
+      gap: 18px;
+    }
+
+    section {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(51, 65, 85, 0.9);
+      padding: 16px 16px 14px;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 16px 35px rgba(15, 23, 42, 0.75);
+    }
+
+    @media (min-width: 768px) {
+      section {
+        padding: 18px 20px 16px;
+      }
+    }
+
+    section h2 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+      color: var(--text-heading);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    section h2::before {
+      content: "";
+      width: 7px;
+      height: 18px;
+      border-radius: 999px;
+      background: linear-gradient(to bottom, var(--accent), transparent);
+      display: inline-block;
+    }
+
+    p {
+      margin: 0 0 8px;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 6px 0 8px;
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 4px;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    .muted {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .pill {
+      padding: 2px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      background: rgba(15, 23, 42, 0.85);
+    }
+
+    footer {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(148, 163, 184, 0.35);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .email {
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .highlight {
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 2px 8px;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      font-size: 0.78rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .highlight-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="glow"></div>
+    <div class="page-inner">
+      <header>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Privacy Policy · Organizer
+        </div>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">
+          This Privacy Policy explains how <strong>Organizer</strong> (“the Extension”, “we”, “us”, or “our”) handles your data when you use the browser extension.
+        </p>
+        <div class="meta">
+          <span><strong>Last updated:</strong> 27 November 2025</span><br />
+          <span><strong>Owner:</strong> Akhilesh thakre</span>
+        </div>
+      </header>
+
+      <main>
+        <section id="overview">
+          <h2>1. Overview</h2>
+          <p>
+            Organizer is a browser extension that replaces your new tab page with a
+            daily planning dashboard. It allows you to create tasks for the day, view calendar
+            events from Google and Microsoft, run multi-search across search engines, and take quick notes.
+          </p>
+          <p>
+            By using the Extension, you agree to the collection and use of information in accordance with this Privacy Policy.
+          </p>
+        </section>
+
+        <section id="information-we-collect">
+          <h2>2. Information We Collect</h2>
+          <p>We only collect or access the minimum data required to provide the Extension’s features.</p>
+
+          <p><strong>2.1 Calendar Data (Google &amp; Microsoft)</strong></p>
+          <p>
+            If you choose to connect your Google or Microsoft account, the Extension may access your
+            calendar data from:
+          </p>
+          <ul>
+            <li>Google Calendar (via <code>www.googleapis.com</code>)</li>
+            <li>Microsoft / Outlook Calendar (via <code>graph.microsoft.com</code>)</li>
+          </ul>
+          <p>The Extension may read data such as:</p>
+          <ul>
+            <li>Event titles</li>
+            <li>Start and end times</li>
+            <li>Event descriptions or locations (if required to display in the UI)</li>
+          </ul>
+          <p>
+            This data is used only to display your calendar events inside the new tab dashboard so you
+            can plan your day. We do <strong>not</strong> modify your calendar, and we do <strong>not</strong> store these events on our own servers.
+          </p>
+
+          <p><strong>2.2 Tasks, Notes &amp; Preferences</strong></p>
+          <p>
+            The Extension allows you to create daily tasks, quick notes, and configure settings (such as quick links or layout preferences).
+            This information is stored using Chrome’s built-in storage mechanisms:
+          </p>
+          <ul>
+            <li><strong>chrome.storage.local</strong> – to store data locally on your device</li>
+            <li><strong>chrome.storage.sync</strong> (if used) – to sync data across your own devices</li>
+          </ul>
+          <p>
+            These data (tasks, notes, preferences) are not sent to any external server managed by us unless explicitly stated.
+          </p>
+
+          <p><strong>2.3 AI Requests (Optional Feature)</strong></p>
+          <p>
+            Organizer may include optional AI-powered features (for example, generating tasks, summaries, or rewriting notes).
+            If you use these features, your prompts and relevant text may be sent to third-party AI APIs, including:
+          </p>
+          <ul>
+            <li>OpenAI – <code>api.openai.com</code></li>
+            <li>Anthropic – <code>api.anthropic.com</code></li>
+            <li>Google Gemini – <code>generativelanguage.googleapis.com</code></li>
+            <li>xAI – <code>api.x.ai</code></li>
+            <li>Groq – <code>api.groq.com</code></li>
+          </ul>
+          <p>
+            These requests are always user-initiated and are used only to generate the requested AI output.
+            We do not store your prompts or AI responses on our own servers.
+            Your interaction with these APIs is also governed by each provider’s own privacy policy.
+          </p>
+        </section>
+
+        <section id="how-we-use">
+          <h2>3. How We Use Your Information</h2>
+          <p>We use the information we access solely to provide and improve the core features of the Extension:</p>
+          <ul>
+            <li>To display your calendar events on the new tab dashboard</li>
+            <li>To allow you to create, edit, and manage daily tasks</li>
+            <li>To store and show your quick notes and quick links</li>
+            <li>To perform multi-search across different search engines</li>
+            <li>To provide AI-generated suggestions or content when you explicitly request them</li>
+          </ul>
+          <p class="muted">
+            We do not use your information for targeted advertising, profiling, or selling your data.
+          </p>
+        </section>
+
+        <section id="permissions">
+          <h2>4. Browser Permissions &amp; Hosts</h2>
+          <p>The Extension requests certain permissions and host access to function properly:</p>
+
+          <p><strong>4.1 New Tab Override</strong></p>
+          <p>
+            The Extension overrides the default new tab page in order to display the planning dashboard
+            (tasks, calendars, notes, and search).
+          </p>
+
+          <p><strong>4.2 Storage</strong></p>
+          <p>
+            The <code>storage</code> permission is used to save your tasks, notes, and settings locally (and optionally via Chrome Sync)
+            so they persist between sessions and across your own devices.
+          </p>
+
+          <p><strong>4.3 Host Permissions</strong></p>
+          <p>The Extension may communicate with the following hosts:</p>
+          <div class="pill-list">
+            <span class="pill">https://www.googleapis.com/*</span>
+            <span class="pill">https://www.google.com/*</span>
+            <span class="pill">https://graph.microsoft.com/*</span>
+            <span class="pill">https://login.microsoftonline.com/*</span>
+            <span class="pill">https://api.openai.com/*</span>
+            <span class="pill">https://api.anthropic.com/*</span>
+            <span class="pill">https://generativelanguage.googleapis.com/*</span>
+            <span class="pill">https://api.x.ai/*</span>
+            <span class="pill">https://api.groq.com/*</span>
+          </div>
+          <ul>
+            <li>
+              <strong>Google &amp; Microsoft Calendar APIs</strong> – to fetch your calendar events after you sign in and grant permission.
+            </li>
+            <li>
+              <strong>OAuth login endpoints</strong> – to securely authenticate your Google and Microsoft accounts.
+            </li>
+            <li>
+              <strong>AI APIs</strong> – to process user-initiated AI requests (for example, generating tasks or summaries).
+            </li>
+          </ul>
+          <p>
+            These endpoints are used only to fetch or send data needed for the Extension’s features. No remote executable code is loaded or run from these hosts.
+          </p>
+        </section>
+
+        <section id="sharing">
+          <h2>5. Data Sharing &amp; Selling</h2>
+          <p>
+            We do <strong>not</strong> sell your data. We do <strong>not</strong> share your personal information with third parties for advertising or marketing purposes.
+          </p>
+          <p>
+            Data may be transmitted to service providers solely to fulfill specific features, for example:
+          </p>
+          <ul>
+            <li>Google and Microsoft – to retrieve calendar data after you connect your account</li>
+            <li>AI providers – to process your optional AI requests</li>
+          </ul>
+          <p>
+            These providers process data according to their own terms and privacy policies. We do not grant them additional rights to your data beyond what is necessary to provide the requested feature.
+          </p>
+        </section>
+
+        <section id="security">
+          <h2>6. Data Security</h2>
+          <p>
+            We take reasonable measures to protect your information, including:
+          </p>
+          <ul>
+            <li>Using HTTPS for all API communications</li>
+            <li>Limiting data access to only what is needed for each feature</li>
+            <li>Avoiding persistent storage of calendar or AI data on our own servers (unless explicitly stated)</li>
+          </ul>
+          <p>
+            However, no method of transmission or electronic storage is completely secure. We cannot guarantee absolute security.
+          </p>
+        </section>
+
+        <section id="children">
+          <h2>7. Children’s Privacy</h2>
+          <p>
+            The Extension is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13.
+          </p>
+        </section>
+
+        <section id="changes">
+          <h2>8. Changes to This Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated “Last updated” date.
+          </p>
+          <p>
+            Your continued use of the Extension after any modifications indicates your acceptance of the updated policy.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2>9. Contact Us</h2>
+          <p>
+            If you have any questions or concerns about this Privacy Policy or the Extension’s data practices, you can contact us at:
+          </p>
+          <p class="highlight">
+            <span class="highlight-dot"></span>
+            <span>Email: <span class="email">akhilesh.thakre8@gmail.com</span></span>
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <div>© <span id="year"></span> Akhilesh Thakre. All rights reserved.</div>
+        <div class="muted">
+          This page is provided for compliance with the Chrome Web Store and similar extension marketplaces.
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // Set current year automatically
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
