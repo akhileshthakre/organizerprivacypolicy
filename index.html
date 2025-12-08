@@ -1,13 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <title>Privacy Policy - Organizer</title>
+  <title>Privacy Policy &amp; Terms - Organizer</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta
-    name="description"
-    content="Privacy Policy for Organizer browser extension."
-  />
+  <meta name="description" content="Privacy Policy for Organizer browser extension." />
   <style>
     :root {
       --bg: #0f172a;
@@ -262,6 +260,7 @@
     }
   </style>
 </head>
+
 <body>
   <div class="page">
     <div class="glow"></div>
@@ -269,14 +268,15 @@
       <header>
         <div class="badge">
           <span class="badge-dot"></span>
-          Privacy Policy · Organizer
+          Privacy Policy &amp; Terms · Organizer
         </div>
-        <h1>Privacy Policy</h1>
+        <h1>Privacy Policy &amp; Terms</h1>
         <p class="subtitle">
-          This Privacy Policy explains how <strong>Organizer</strong> (“the Extension”, “we”, “us”, or “our”) handles your data when you use the browser extension.
+          This Privacy Policy explains how <strong>Organizer</strong> (“the Extension”, “we”, “us”, or “our”) handles
+          your data when you use the browser extension.
         </p>
         <div class="meta">
-          <span><strong>Last updated:</strong> 27 November 2025</span><br />
+          <span><strong>Last updated:</strong> 8 December 2025</span><br />
           <span><strong>Owner:</strong> Akhilesh thakre</span>
         </div>
       </header>
@@ -290,7 +290,8 @@
             events from Google and Microsoft, run multi-search across search engines, and take quick notes.
           </p>
           <p>
-            By using the Extension, you agree to the collection and use of information in accordance with this Privacy Policy.
+            By using the Extension, you agree to the collection and use of information in accordance with this Privacy
+            Policy.
           </p>
         </section>
 
@@ -298,29 +299,32 @@
           <h2>2. Information We Collect</h2>
           <p>We only collect or access the minimum data required to provide the Extension’s features.</p>
 
-          <p><strong>2.1 Calendar Data (Google &amp; Microsoft)</strong></p>
+          <p><strong>2.1 Calendar &amp; Task Data</strong></p>
           <p>
-            If you choose to connect your Google or Microsoft account, the Extension may access your
-            calendar data from:
+            If you choose to connect your Google, Microsoft, or Todoist account, the Extension may access your
+            calendar and task data from:
           </p>
           <ul>
-            <li>Google Calendar (via <code>www.googleapis.com</code>)</li>
+            <li>Google Calendar &amp; Tasks (via <code>googleapis.com</code>)</li>
             <li>Microsoft / Outlook Calendar (via <code>graph.microsoft.com</code>)</li>
+            <li>Todoist (via <code>api.todoist.com</code>)</li>
           </ul>
           <p>The Extension may read data such as:</p>
           <ul>
-            <li>Event titles</li>
-            <li>Start and end times</li>
-            <li>Event descriptions or locations (if required to display in the UI)</li>
+            <li>Event/Task titles and descriptions</li>
+            <li>Due dates and times</li>
+            <li>Project or list names</li>
           </ul>
           <p>
-            This data is used only to display your calendar events inside the new tab dashboard so you
-            can plan your day. We do <strong>not</strong> modify your calendar, and we do <strong>not</strong> store these events on our own servers.
+            This data is used only to display your schedule inside the new tab dashboard.
+            We do <strong>not</strong> modify your data without your action, and we do <strong>not</strong> store this
+            data on our own servers.
           </p>
 
           <p><strong>2.2 Tasks, Notes &amp; Preferences</strong></p>
           <p>
-            The Extension allows you to create daily tasks, quick notes, and configure settings (such as quick links or layout preferences).
+            The Extension allows you to create daily tasks, quick notes, and configure settings (such as quick links or
+            layout preferences).
             This information is stored using Chrome’s built-in storage mechanisms:
           </p>
           <ul>
@@ -328,26 +332,11 @@
             <li><strong>chrome.storage.sync</strong> (if used) – to sync data across your own devices</li>
           </ul>
           <p>
-            These data (tasks, notes, preferences) are not sent to any external server managed by us unless explicitly stated.
+            These data (tasks, notes, preferences) are not sent to any external server managed by us unless explicitly
+            stated.
           </p>
 
-          <p><strong>2.3 AI Requests (Optional Feature)</strong></p>
-          <p>
-            Organizer may include optional AI-powered features (for example, generating tasks, summaries, or rewriting notes).
-            If you use these features, your prompts and relevant text may be sent to third-party AI APIs, including:
-          </p>
-          <ul>
-            <li>OpenAI – <code>api.openai.com</code></li>
-            <li>Anthropic – <code>api.anthropic.com</code></li>
-            <li>Google Gemini – <code>generativelanguage.googleapis.com</code></li>
-            <li>xAI – <code>api.x.ai</code></li>
-            <li>Groq – <code>api.groq.com</code></li>
-          </ul>
-          <p>
-            These requests are always user-initiated and are used only to generate the requested AI output.
-            We do not store your prompts or AI responses on our own servers.
-            Your interaction with these APIs is also governed by each provider’s own privacy policy.
-          </p>
+
         </section>
 
         <section id="how-we-use">
@@ -358,7 +347,7 @@
             <li>To allow you to create, edit, and manage daily tasks</li>
             <li>To store and show your quick notes and quick links</li>
             <li>To perform multi-search across different search engines</li>
-            <li>To provide AI-generated suggestions or content when you explicitly request them</li>
+
           </ul>
           <p class="muted">
             We do not use your information for targeted advertising, profiling, or selling your data.
@@ -377,7 +366,8 @@
 
           <p><strong>4.2 Storage</strong></p>
           <p>
-            The <code>storage</code> permission is used to save your tasks, notes, and settings locally (and optionally via Chrome Sync)
+            The <code>storage</code> permission is used to save your tasks, notes, and settings locally (and optionally
+            via Chrome Sync)
             so they persist between sessions and across your own devices.
           </p>
 
@@ -385,45 +375,44 @@
           <p>The Extension may communicate with the following hosts:</p>
           <div class="pill-list">
             <span class="pill">https://www.googleapis.com/*</span>
-            <span class="pill">https://www.google.com/*</span>
+            <span class="pill">https://tasks.googleapis.com/*</span>
+            <span class="pill">https://api.todoist.com/*</span>
             <span class="pill">https://graph.microsoft.com/*</span>
             <span class="pill">https://login.microsoftonline.com/*</span>
-            <span class="pill">https://api.openai.com/*</span>
-            <span class="pill">https://api.anthropic.com/*</span>
-            <span class="pill">https://generativelanguage.googleapis.com/*</span>
-            <span class="pill">https://api.x.ai/*</span>
-            <span class="pill">https://api.groq.com/*</span>
+
           </div>
           <ul>
             <li>
-              <strong>Google &amp; Microsoft Calendar APIs</strong> – to fetch your calendar events after you sign in and grant permission.
+              <strong>Calendar &amp; Task APIs</strong> – to fetch your events and tasks from Google, Microsoft, and
+              Todoist after you grant permission.
             </li>
             <li>
               <strong>OAuth login endpoints</strong> – to securely authenticate your Google and Microsoft accounts.
             </li>
-            <li>
-              <strong>AI APIs</strong> – to process user-initiated AI requests (for example, generating tasks or summaries).
-            </li>
+
           </ul>
           <p>
-            These endpoints are used only to fetch or send data needed for the Extension’s features. No remote executable code is loaded or run from these hosts.
+            These endpoints are used only to fetch or send data needed for the Extension’s features. No remote
+            executable code is loaded or run from these hosts.
           </p>
         </section>
 
         <section id="sharing">
           <h2>5. Data Sharing &amp; Selling</h2>
           <p>
-            We do <strong>not</strong> sell your data. We do <strong>not</strong> share your personal information with third parties for advertising or marketing purposes.
+            We do <strong>not</strong> sell your data. We do <strong>not</strong> share your personal information with
+            third parties for advertising or marketing purposes.
           </p>
           <p>
             Data may be transmitted to service providers solely to fulfill specific features, for example:
           </p>
           <ul>
             <li>Google and Microsoft – to retrieve calendar data after you connect your account</li>
-            <li>AI providers – to process your optional AI requests</li>
+
           </ul>
           <p>
-            These providers process data according to their own terms and privacy policies. We do not grant them additional rights to your data beyond what is necessary to provide the requested feature.
+            These providers process data according to their own terms and privacy policies. We do not grant them
+            additional rights to your data beyond what is necessary to provide the requested feature.
           </p>
         </section>
 
@@ -435,34 +424,67 @@
           <ul>
             <li>Using HTTPS for all API communications</li>
             <li>Limiting data access to only what is needed for each feature</li>
-            <li>Avoiding persistent storage of calendar or AI data on our own servers (unless explicitly stated)</li>
+            <li>Avoiding persistent storage of calendar data on our own servers (unless explicitly stated)</li>
           </ul>
           <p>
-            However, no method of transmission or electronic storage is completely secure. We cannot guarantee absolute security.
+            However, no method of transmission or electronic storage is completely secure. We cannot guarantee absolute
+            security.
           </p>
         </section>
 
         <section id="children">
           <h2>7. Children’s Privacy</h2>
           <p>
-            The Extension is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13.
+            The Extension is not directed to children under the age of 13, and we do not knowingly collect personal
+            information from children under 13.
           </p>
         </section>
 
         <section id="changes">
           <h2>8. Changes to This Privacy Policy</h2>
           <p>
-            We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated “Last updated” date.
+            We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated
+            “Last updated” date.
           </p>
           <p>
             Your continued use of the Extension after any modifications indicates your acceptance of the updated policy.
           </p>
         </section>
 
-        <section id="contact">
-          <h2>9. Contact Us</h2>
+        <section id="terms">
+          <h2>9. Terms &amp; Conditions</h2>
+          <p>By using the Extension, you agree to the following terms:</p>
+
+          <p><strong>9.1 Email Linking</strong></p>
+          <p>Your email address will be linked to your license key for verification purposes when you upgrade to
+            Premium.</p>
+
+          <p><strong>9.2 Refund Policy</strong></p>
           <p>
-            If you have any questions or concerns about this Privacy Policy or the Extension’s data practices, you can contact us at:
+            You can claim a full refund within <strong>7 days</strong> of purchase. To request a refund, please send an
+            email to
+            <a href="mailto:akhilesh.thakre8@gmail.com">akhilesh.thakre8@gmail.com</a> with your purchase details.
+          </p>
+
+          <p><strong>9.3 Microsoft Calendar Sync</strong></p>
+          <p>
+            If your organization manages your Microsoft 365 account, admin approval may be required to enable calendar
+            sync functionality.
+            This is a security setting controlled by your organization, not the Extension.
+          </p>
+
+          <p><strong>9.4 Data Storage &amp; Backups</strong></p>
+          <p>
+            All your data is stored locally in your browser. We do not maintain a cloud backup of your tasks or notes.
+            You are responsible for exporting your data (Settings &rarr; Export CSV) regularly to prevent data loss.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2>10. Contact Us</h2>
+          <p>
+            If you have any questions or concerns about this Privacy Policy or the Extension’s data practices, you can
+            contact us at:
           </p>
           <p class="highlight">
             <span class="highlight-dot"></span>
@@ -485,4 +507,5 @@
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
+
 </html>
